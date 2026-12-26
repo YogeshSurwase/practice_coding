@@ -5,11 +5,13 @@ public class Employee {
 	int id;
 	String name;
 	String department;
-	public Employee(int id, String name, String department) {
+	int age;
+	public Employee(int id, String name, String department, int age) {
 		super();
 		this.id = id;
 		this.name = name;
 		this.department = department;
+		this.age = age;
 	}
 	public int getId() {
 		return id;
@@ -28,6 +30,12 @@ public class Employee {
 	}
 	public void setDepartment(String department) {
 		this.department = department;
+	}
+	public int getAge() {
+		return age;
+	}
+	public void setAge(int age) {
+		this.age = age;
 	}
 	
 	
